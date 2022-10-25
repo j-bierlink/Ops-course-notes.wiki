@@ -1,4 +1,6 @@
 # How to build a PC
+This article helps in the understanding of the various computer components and how the come together to make an operating/functioning computer. 
+
 The first thing to keep in mind when building a computer is to establish a budget based on your needs. The CPU, the brain, will most likely be the most expensive component. 
 
 The main components needed are: 
