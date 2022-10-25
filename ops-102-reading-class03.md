@@ -1,4 +1,4 @@
-# Bios-Basic Input Output System (ROMBIOS) 
+# Bios-Basic Input Output System (ROMBIOS) and CMOS-Complementary Metal Oxide Semiconductor
 The BIOS is a system utility program which loads the OS when the computer turns on. It starts the functions that enable the user to actually use the computer. 
 
 The operating system acts as an interface between hardware and applications. The OS must be completely loaded into the RAM to fully operate.  
