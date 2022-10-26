@@ -1,3 +1,4 @@
+This reading assignment gives the foundational steps for operating in Linux. It has rules and new terms that are necessary for using this operating system. 
 # Linux Command for Beginners
 Linux command line/shell, terminal, console, prompt – gives ability to copy and paste commands from websites, offers flexibility.
 ### History
