@@ -1,3 +1,4 @@
+These articles give background, protocols and directions for using Remote Desktop Protocol. 
 # SHH Protocol – Secure Remote Login and File Transfer
 SSH – Secure Shell – method of remote login from one computer to another. Uses include: providing secure access for users and automated processes, interact and automated file transfers, issuing remote commands, and managing network infrastructure and other mission critical components. Works in the client-server model – client drives connection, uses a public key to verify identity of server. Uses symmetric encryption and hashing algorithms to ensure privacy and integrity of data. 
 
