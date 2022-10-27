@@ -11,6 +11,8 @@ Welcome to the Ops-course-notes wiki!
 
 [Day 5 Reading Notes - Linux Command for Beginners](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class05)
 
-[Day 6 Reading - The WRT54GL](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class06)
+[Day 6 Reading Notes- The WRT54GL](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class06)
 
 [Day 7 Reading Notes - Remote Desktop Protocol](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class07)
+
+[Day 8 Reading Notes - What is an ISO File?](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class08)
