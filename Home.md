@@ -10,3 +10,5 @@ Welcome to the Ops-course-notes wiki!
 [Day 4 Reading Notes - Ubuntu Linux](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class04)
 
 [Day 5 Reading Notes - Linux Command for Beginners](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class05)
+
+[Day 6 Reading - The WRT54GL](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class06)
