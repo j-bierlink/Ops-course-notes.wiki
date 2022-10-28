@@ -1,4 +1,4 @@
-Welcome to the Ops-course-notes wiki!
+[Day 9 Reading Notes - Command Prompt](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class09)Welcome to the Ops-course-notes wiki!
 # Table of Contents
 
 [Day 1 Reading Notes - The Big Hack](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class01)
@@ -16,3 +16,6 @@ Welcome to the Ops-course-notes wiki!
 [Day 7 Reading Notes - Remote Desktop Protocol](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class07)
 
 [Day 8 Reading Notes - What is an ISO File?](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class08)
+
+[Day 9 Reading Notes - Command Prompt](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class09)
+
