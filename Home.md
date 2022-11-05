@@ -1,4 +1,4 @@
-[Day 9 Reading Notes - Command Prompt](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class09)Welcome to the Ops-course-notes wiki!
+Welcome to the Ops-course-notes wiki!
 # Table of Contents
 
 [102 Reading Notes - The Big Hack](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class01)
