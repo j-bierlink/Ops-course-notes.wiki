@@ -19,3 +19,5 @@ Welcome to the Ops-course-notes wiki!
 
 [102 Reading Notes - Command Prompt](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class09)
 
+[201 Reading Notes - How to Use System Restore](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class01)
+
