@@ -1,3 +1,5 @@
+This is a step-by-step guide on how to perform a System Restore. I do not have a great analogy from my previous work experience because I have not had an opportunity to utilize this function; however, I can think of a few times in my life that this feature would have been nice. 
+
 # How to Use System Restore in Windows
 Allows you to revert to a previous software, registry, and driver configuration called a RESTORE POINT. This is a tool to use in the early troubleshooting process and usually takes 10 – 30 minutes.
 
