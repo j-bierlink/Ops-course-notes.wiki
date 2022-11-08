@@ -1,6 +1,8 @@
 Welcome to the Ops-course-notes wiki!
 # Table of Contents
 
+## 102 Reading Notes
+
 [102 Reading Notes - The Big Hack](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class01)
 
 [102 Reading  Notes - How to Build a PC](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class02)
@@ -18,6 +20,8 @@ Welcome to the Ops-course-notes wiki!
 [102 Reading Notes - What is an ISO File?](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class08)
 
 [102 Reading Notes - Command Prompt](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-102-reading-class09)
+
+## 201 Reading Notes
 
 [201 Reading Notes - How to Use System Restore](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class01)
 
