@@ -27,3 +27,5 @@ Welcome to the Ops-course-notes wiki!
 
 [201 Reading Notes - Dev Tools -Git, GitHub, VSCode](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class02)
 
+[201 Reading Notes - Introduction to Help Desk Support Roles](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class03)
+
