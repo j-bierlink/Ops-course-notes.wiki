@@ -29,3 +29,5 @@ Welcome to the Ops-course-notes wiki!
 
 [201 Reading Notes - Introduction to Help Desk Support Roles](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class03)
 
+[201 Reading Notes - How to Troubleshoot – CompTIA](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class04)
+
