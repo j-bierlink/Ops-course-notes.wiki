@@ -1,3 +1,4 @@
+I love a list and I like a process. This should make the task of troubleshooting a bit less daunting.
 # How to Troubleshoot – CompTIA 
 
 ### 1. Identify the Problem
