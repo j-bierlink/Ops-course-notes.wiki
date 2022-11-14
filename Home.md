@@ -33,3 +33,5 @@ Welcome to the Ops-course-notes wiki!
 
 [201 Reading Notes - SMB Port + Ports 445 and 139 Explained](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class05)
 
+[201 Reading Notes - Windows Defender Security Center](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class06)
+
