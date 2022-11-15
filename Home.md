@@ -35,3 +35,5 @@ Welcome to the Ops-course-notes wiki!
 
 [201 Reading Notes - Windows Defender Security Center](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class06)
 
+[201 Reading Notes - Powershell](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class07)
+
