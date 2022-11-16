@@ -37,3 +37,5 @@ Welcome to the Ops-course-notes wiki!
 
 [201 Reading Notes - Powershell](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class07)
 
+[201 Reading Notes - Windows Registry](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-notes-08)
+
