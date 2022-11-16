@@ -13,6 +13,8 @@
   * To change a value, double-click it in the right pane and enter the new value
   * Can download (from trusted sources) and run .reg files, which contain a change that’s applied when you run them. 
 
+https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/
+
 
 
 
