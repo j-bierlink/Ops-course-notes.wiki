@@ -1,5 +1,5 @@
 # SOPs
-
+https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx
 * Standard operating procedure (SOP) - specific to your company or organization that describes the activities necessary to complete a particular task
   * Policy - "why"
   * SOP - "What, when and why"
