@@ -39,3 +39,4 @@ Welcome to the Ops-course-notes wiki!
 
 [201 Reading Notes - Windows Registry](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-notes-08)
 
+[201 Reading Notes - SOPs](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-notes-09)
