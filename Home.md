@@ -44,3 +44,5 @@ Welcome to the Ops-course-notes wiki!
 [201 Reading Notes - Get Started with Veeam](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class10)
 
 [201 Reading Notes - SSD Data Recovery and DBAN](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class11)
+
+[201 Reading Notes - pfSense](https://github.com/j-bierlink/Ops-course-notes/wiki/201-reading-notes---class-12)
