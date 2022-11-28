@@ -48,3 +48,5 @@ Welcome to the Ops-course-notes wiki!
 [201 Reading Notes - pfSense](https://github.com/j-bierlink/Ops-course-notes/wiki/201-reading-notes---class-12)
 
 [201 Reading Notes - AWS Cloud EC2](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class13)
+
+[201 Reading Notes - How to remove malware from your Windows PC](https://github.com/j-bierlink/Ops-course-notes/wiki/ops-201-reading-class14)
